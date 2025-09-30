@@ -1,85 +1,101 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FilmesFlix</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FilmesFlix</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h2>
-            <marquee 
-            behavior="scroll" 
-            direction="left" 
-            scrollamount="12" 
-            loop="infinite" 
-            bgcolor="#f0f0f0">
-            VNW FLIX, AQUI VOCÊ ENCONTRA OS MELHORES FILMES DO CINEMA PARA ASSISTIR
-            </marquee>
-        </h2>
-    </header>
+  <header>
+        <h1>🎬 VNW FLIX</h1>
+        <p class="tagline">
+        Aqui você encontra os melhores filmes do cinema para assistir
+        </p>
+        <nav>
+        <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Filmes</a></li>
+            <li><a href="#">Series</a></li>
+            <li><a href="#">Kids</a></li>
+        </ul>
+        </nav>
+  </header>
 
-    <!--Conteudo principal-->
-    <main>
-        <!--<div> (abreviação de "division" ou divisão) é um contêiner genérico usado para agrupar elementos HTML e criar blocos de conteúdo.-->
-            <!-- Card -->
-        <div>
-            <h2>Os vingadores Ultimato</h2>
-            
-            <br>Após a eliminação de metade da vida no universo por Thanos em Guerra Infinita os Vingadores sobreviventes,
-            <br>desolados e em busca de um futuro, descobrem uma maneira de viajar no tempo para reverter as ações do vilão,
-            <br>usando as Joias do Infinito de outros tempos.<p>
-            <img src="https://i.pinimg.com/736x/01/70/d5/0170d52a20166318b79b4a5955b52052.jpg" alt="Os Vingadores: ultimate"
-            width="280"
-            height="320">
-            <p><button><a href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a></button></p>
-
-            <h2>Esquadrão Class A</h2>
-            <br> Esquadrão Classe A segue um grupo de quatro veteranos do Exército, acusados injustamente de um crime que não cometeram,
-            <br> escapam da prisão e se tornam mercenários, ajudando pessoas necessitadas enquanto são perseguidos pelo governo.<p>
-            <img src="https://encurtador.com.br/LWCzi" alt="Filme: Esquadrão classe A"
-            width="280"
-            height="320">
-            <p><button><a href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a></button></p>
-            
-            <h2>O Protetor</h2>
-            <br>O Protetor" (The Equalizer) conta a história de Robert Mc Call (Denzel Washington), um ex-agente de operações especiais que se aposenta
-            <br>e tenta viver uma vida pacífica em Boston, mas seu desejo por justiça o leva a proteger uma jovem de uma máfia russa violenta,
-            <br>usando suas habilidades letais para enfrentar seus opressores.<p>
-            <img src="https://encurtador.com.br/cIba7" alt="Filme: O protetor"
-            width="280"
-            height="320">
-            <p><button><a href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a></button></p>
-
-            <h2>John Wick</h2>
-            <br> John Wick é um lendário assassino aposentado que é forçado a voltar à ação após um incidente trágico: ladrões roubam seu carro e matam seu cachorro,
-            <br>um presente de sua falecida esposa. Desolado e sem nada a perder, John resgata sua antiga vida de violência para buscar vingança contra os responsáveis,
-            <br> mergulhando novamente no perigoso mundo da máfia russa.<p>
-            <img src="https://encurtador.com.br/ktOoM" alt="Filme: John Wick"
-            width="280"
-            height="320">
-            <p><button><a href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a></button></p>
-
-            <h2>Beeckeeper</h2>
-            <br>Beekeeper" pode referir-se a um filme de ação de 2024 protagonizado por Jason Statham, onde um ex-agente secreto usa o nome de código "Beekeeper"
-            <br>numa campanha de vingança contra uma organização criminosa. O termo também pode designar a aplicação móvel "Beekeeper",
-            <br>uma plataforma de comunicação para trabalhadores da linha da frente em empresas, e a profissão de apicultor, alguém que cria e cuida de abelhas.<p>
-            <img src="https://encurtador.com.br/P9VTM" alt="Filme: Beeckeeper"
-            width="280"
-            height="320">
-            <p><button><a href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a></button></p>
-
-            <h2>Rota de fuga</h2>
-            <br>"Rota de Fuga" é um filme de ação sobre Ray Breslin (Sylvester Stallone), um especialista em segurança que projeta prisões à prova de fuga.
-            <br>Ele é injustamente preso e enviado para a prisão que ele próprio projetou, a prisão de segurança máxima "A Tumba".
-            <br>Juntamente com o detento Rottmayer (Arnold Schwarzenegger),Breslin precisa usar sua inteligência e conhecimento para encontrar uma brecha e escapar,
-            <br>enfrentando o diretor cruel da prisão e seus guarda-costas. <p>
-
-            <img src="https://br.web.img3.acsta.net/c_310_420/pictures/210/432/21043245_20130923232024873.jpg" alt="Filme: Rota de fuga"
-            width="280"
-            height="320">
-            <p><button><a href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a></button></p>
+    <main class="container">
+        <!-- Card -->
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/01/70/d5/0170d52a20166318b79b4a5955b52052.jpg" alt="Os Vingadores Ultimato">
+            <div class="card-content">
+                <h2>Os Vingadores: Ultimato</h2>
+                <p>
+                Após a eliminação de metade da vida no universo por Thanos, os Vingadores sobreviventes descobrem uma forma de
+                viajar no tempo para reverter as ações do vilão.
+                </p>
+                <a class="btn" href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a>
+            </div>
         </div>
+
+        <div class="card">
+            <img src="https://encurtador.com.br/43Qpn" alt="Esquadrão Classe A">
+            <div class="card-content">
+                <h2>Esquadrão Classe A</h2>
+                <p>
+                Um grupo de veteranos do Exército, acusados injustamente, escapa da prisão e se torna mercenários ajudando pessoas
+                necessitadas.
+                </p>
+                <a class="btn" href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a>
+            </div>
+        </div>
+            
+        <div class="card">
+            <img src="https://encurtador.com.br/cIba7" alt="Filme: O protetor">
+            <div class="card-content">
+                <h2>O Protetor</h2>
+                <p>
+                O Protetor" Um ex-agente de operações especiais que se aposenta e tenta viver uma vida pacífica em Boston, mas seu desejo por justiça o leva a proteger uma jovem de uma máfia russa violenta,
+                usando suas habilidades letais para enfrentar seus opressores.
+                </p>
+                <a class="btn" href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://encurtador.com.br/dA85Q" alt="Filme: John Wick">
+            <div class="card-content">
+                <h2>John Wick</h2>
+                <p>
+                John Wick é um lendário assassino aposentado que é forçado a voltar à ação após um incidente trágico: ladrões roubam seu carro e matam seu cachorro,
+                um presente de sua falecida esposa.
+                </p>
+                <a class="btn" href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a>
+            </div>
+        </div>
+
+         <div class="card">
+            <img src="https://encurtador.com.br/P9VTM" alt="Filme: Beeckeeper">
+            <div class="card-content">
+                <h2>Beekeeper</h2>
+                <p>
+                Por Jason Statham, onde um ex-agente secreto usa o nome de código "Beekeeper"
+                numa campanha de vingança contra uma organização criminosa. O termo também pode designar a aplicação móvel "Beekeeper".
+                </p>
+                <a class="btn" href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a>
+            </div>
+        </div>
+
+         <div class="card">
+            <img src="https://br.web.img3.acsta.net/c_310_420/pictures/210/432/21043245_20130923232024873.jpg" alt="Filme: Rota de fuga">
+            <div class="card-content">
+                <h2>Rota de fuga</h2>
+                <p>
+                Rota de Fuga" é um filme de ação sobre Ray Breslin (Sylvester Stallone), um especialista em segurança que projeta prisões à prova de fuga.
+                Ele é injustamente preso e enviado para a prisão que ele próprio projetou, a prisão de segurança máxima "A Tumba".
+                </p>
+                <a class="btn" href="https://www.adorocinema.com/" target="_blank">Assistir Agora</a>
+            </div>
+        </div>
+
     </main>
 </body>
 </html>
